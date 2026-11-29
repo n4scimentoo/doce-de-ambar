@@ -126,7 +126,7 @@ A aplicação ficará disponível em `http://localhost:5173` (porta padrão do V
 
 ## 🎨 Design e identidade visual
 
-- **Protótipo no Figma:** `[adicionar link do arquivo Figma]`
+- **Protótipo no Figma:** ``
 - **Paleta de cores:** inspirada no tom âmbar que dá nome à marca, configurada no `tailwind.config.js` como cores personalizadas do tema.
 - **Tipografia:** definida no protótipo e aplicada via Tailwind.
 - **Imagens:** fotos reais dos produtos, logo da empresa e foto da proprietária, fornecidas pela cliente.
