@@ -1,6 +1,6 @@
 import type { Loja, Passo } from '../types'
 import bolos from '../assets/bolos.jpg'
-import fotoRenata from '../assets/IMG_9035.jpg'
+import fotoRenata from '../assets/IMG_0001.jpg'
 
 // Dados da loja. Substitua os valores entre colchetes pelos reais.
 export const loja: Loja = {
