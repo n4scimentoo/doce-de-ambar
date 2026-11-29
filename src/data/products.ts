@@ -1,5 +1,5 @@
 import type { Product } from '../types'
-import fotoChocolate from  '../assets/bolo_chocolate.png'
+import fotoChocolate from  '../assets/bolo6_chocolate.jpeg'
 import fotoCoco from '../assets/bolo_coco.png'
 //import fotoCoco from '../assets/bolo_coco.png'
 import bolos from '../assets/bolos_prestigio.png'
