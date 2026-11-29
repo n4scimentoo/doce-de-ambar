@@ -1,8 +1,8 @@
 import type { Product } from '../types'
-import fotoChocolate from  '../assets/bolo6_chocolate.jpeg'
-import fotoCoco from '../assets/bolo_coco.png'
+import fotoChocolate from  '../assets/bolo6_chocolate.jpg'
+import fotoCoco from '../assets/bolo_coco.jpg'
 //import fotoCoco from '../assets/bolo_coco.png'
-import bolos from '../assets/bolos_prestigio.png'
+import bolos from '../assets/bolos_prestigio.jpg'
 
 // preco: número (ex.: 12.5) ou null para "a confirmar". foto: caminho em /public ou null.
 export const products: Product[] = [
