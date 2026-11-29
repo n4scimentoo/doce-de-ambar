@@ -1,4 +1,4 @@
-# 🍰 Doce de Âmbar — Landing Page
+# 🍰 Doce de Âmbar
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-F59E0B)
 ![React](https://img.shields.io/badge/React-18+-61DAFB?logo=react&logoColor=white)
@@ -6,7 +6,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![Design](https://img.shields.io/badge/design-Figma-F24E1E?logo=figma&logoColor=white)
 
-Landing page institucional e de apresentação de produtos da **Doce de Âmbar**, loja especializada em bolos, trufas e doces em geral. O projeto foi desenvolvido sob demanda para a proprietária do estabelecimento, com o objetivo de formalizar a presença digital da marca e facilitar o contato e a compra pelos clientes.
+Landing page institucional e de apresentação de produtos da **Doce de Âmbar**, loja especializada em doces em geral. O projeto foi desenvolvido sob demanda para a proprietária do estabelecimento, com o objetivo de formalizar a presença digital da marca e facilitar o contato e a compra pelos clientes.
 
 ---
 
@@ -35,7 +35,7 @@ O projeto também serve como **registro formal do trabalho** entregue à cliente
 
 ## 🎯 Intenção e objetivos
 
-**Intenção principal:** dar à Doce de Âmbar uma vitrine digital profissional, que transmita o cuidado artesanal da marca e reduza o atrito entre o cliente interessado e o pedido.
+**Intenção principal:** Dar à Doce de Âmbar uma vitrine digital profissional, que transmita o cuidado artesanal da marca e reduza o atrito entre o cliente interessado e o pedido. Uma página criada com identidade, fornecendo informações sobre o objetivo principal dos clientes da Doce de Ambar.
 
 **Objetivos específicos:**
 
@@ -48,15 +48,15 @@ O projeto também serve como **registro formal do trabalho** entregue à cliente
 
 ## 🧩 Escopo da página
 
-| Seção | Descrição |
-| --- | --- |
-| **Cabeçalho / Logo** | Identidade da marca e navegação entre as seções. |
-| **Apresentação (Hero)** | Mensagem de boas-vindas e destaque visual dos produtos. |
-| **Catálogo** | Bolos, trufas e demais doces, com foto, nome e descrição de cada item. |
-| **Delivery e pagamento** | Como funciona a entrega e quais formas de pagamento são aceitas. |
-| **Sobre a dona** | Imagem e breve apresentação da proprietária do estabelecimento. |
-| **Agradecimento** | Mensagem de agradecimento pela compra. |
-| **Rodapé** | Informações de contato e créditos. |
+| Seção                    | Descrição                                                              |
+| ------------------------ | ---------------------------------------------------------------------- |
+| **Cabeçalho / Logo**     | Identidade da marca e navegação entre as seções.                       |
+| **Apresentação**         | Mensagem de boas-vindas e destaque visual dos produtos.                |
+| **Catálogo**             | Bolos, trufas e demais doces, com foto, nome e descrição de cada item. |
+| **Delivery e pagamento** | Como funciona a entrega e quais formas de pagamento são aceitas.       |
+| **Sobre a dona**         | Imagem e breve apresentação da proprietária do estabelecimento.        |
+| **Agradecimento**        | Mensagem de agradecimento pela compra.                                 |
+| **Rodapé**               | Informações de contato e créditos.                                     |
 
 ## 🛠️ Tecnologias
 
@@ -67,8 +67,6 @@ O projeto também serve como **registro formal do trabalho** entregue à cliente
 - **Git / GitHub** — versionamento e hospedagem do código.
 
 ## 📁 Estrutura do projeto
-
-> A organização abaixo é a estrutura de referência. Ajuste os nomes conforme os componentes existentes no seu código.
 
 ```text
 doce-de-ambar/
@@ -107,16 +105,12 @@ doce-de-ambar/
 ### Passo a passo
 
 ```bash
-# 1. Clone o repositório
-git clone https://github.com/<seu-usuario>/doce-de-ambar.git
+git clone https://github.com/n4scimentoo/doce-de-ambar.git
 
-# 2. Acesse a pasta do projeto
 cd doce-de-ambar
 
-# 3. Instale as dependências
 npm install
 
-# 4. Inicie o servidor de desenvolvimento
 npm run dev
 ```
 
@@ -124,10 +118,10 @@ A aplicação ficará disponível em `http://localhost:5173` (porta padrão do V
 
 ### Scripts disponíveis
 
-| Comando | Função |
-| --- | --- |
-| `npm run dev` | Inicia o ambiente de desenvolvimento. |
-| `npm run build` | Gera a versão otimizada para produção. |
+| Comando           | Função                                        |
+| ----------------- | --------------------------------------------- |
+| `npm run dev`     | Inicia o ambiente de desenvolvimento.         |
+| `npm run build`   | Gera a versão otimizada para produção.        |
 | `npm run preview` | Pré-visualiza localmente o build de produção. |
 
 ## 🎨 Design e identidade visual
@@ -154,7 +148,7 @@ export interface Produto {
   id: number;
   nome: string;
   descricao: string;
-  categoria: 'bolo' | 'trufa' | 'doce';
+  categoria: "bolo" | "trufa" | "doce";
   imagem: string;
 }
 ```
@@ -170,9 +164,9 @@ export interface Produto {
 
 Sugestões de evolução, a serem alinhadas com a cliente:
 
-- [ ] Botão de pedido integrado ao WhatsApp
 - [ ] Seção de depoimentos de clientes
-- [ ] Galeria de encomendas especiais (bolos personalizados)
+- [ ]
+- [ ]
 - [ ] Otimização de SEO e metadados para compartilhamento em redes sociais
 - [ ] Publicação em domínio próprio
 
@@ -180,14 +174,14 @@ Sugestões de evolução, a serem alinhadas com a cliente:
 
 **Status do projeto:** em desenvolvimento.
 
-**Cliente:** Doce de Âmbar — `[nome da proprietária]`.
+**Cliente:** Doce de Âmbar — `Renata Sousa`.
 
 **Propriedade intelectual:**
 
 - O logotipo, as fotografias e demais materiais de marca pertencem à **Doce de Âmbar** e à sua proprietária, sendo utilizados neste projeto mediante autorização.
 - O código-fonte foi desenvolvido por **Emanuel Filipe Nascimento da Boa Morte** para uso da cliente. Sua reprodução, redistribuição ou uso em outros projetos depende de autorização prévia do autor.
 
-**Licença:** `[definir]` — recomenda-se manter *Todos os direitos reservados* enquanto o projeto for de uso exclusivo da cliente. Caso o código seja aberto, substituir por uma licença como MIT e incluir o arquivo `LICENSE`.
+**Licença:** _Todos os direitos reservados_
 
 **Privacidade (LGPD):** a página, em sua versão atual, não coleta dados pessoais dos visitantes. Caso sejam adicionados formulários, analytics ou integrações de contato, será necessário incluir uma política de privacidade em conformidade com a Lei nº 13.709/2018 (LGPD).
 
@@ -198,9 +192,9 @@ Sugestões de evolução, a serem alinhadas com a cliente:
 **Desenvolvedor:** Emanuel Filipe Nascimento da Boa Morte
 Estudante de Engenharia de Software — Salvador, Bahia
 
-- GitHub: `[link do perfil]`
-- LinkedIn: `[link do perfil]`
-- E-mail: `[seu e-mail]`
+- GitHub: `https://github.com/n4scimentoo`
+- LinkedIn: `https://www.linkedin.com/in/filiipe-n4scimento/`
+- E-mail: `emanuel.morte@ucsal.edu.br`
 
 ---
 
